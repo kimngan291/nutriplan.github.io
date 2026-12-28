@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Text Formatting</title>
+</head>
+<body style="font-family: 'Times New Roman', serif;">
+    <h1 align="center" style="color: #00ffff; text-shadow: 1px 1px 1px #999;">Text Formatting</h1>
+
+
+    <p>
+        <b style="color: blue;"><u>Chemical:</u></b>
+        <i>Axit Sunfuric:</i>
+        <span style="color: #cc00cc;">H<sub>2</sub>SO<sub>4</sub></span>
+    </p>
+
+
+    <p>
+        <b style="color: blue;"><u>Mathematic:</u></b>
+        <i>Equation:</i>
+        <span style="color: #cc00cc;">ax<sup>2</sup> + bx + c = 0</span>
+    </p>
+
+
+    <p>
+        <b style="color: blue;"><u>Technical:</u></b>
+        <span style="color: #cc6600;">Print result:</span>
+    </p>
+
+
+    <pre style="font-family: 'Courier New', monospace; font-size: 14px;">
+int num, res;
+printf(<span style="color: red;">"-------TEST THE NUMBER IS EVEN OR ODD----------"</span>);
+printf(<span style="color: red;">"\nEnter a number :"</span>);
+scanf(<span style="color: red;">"%d"</span>,&num);
+res = num % 2;
+<span style="color: red;">if</span> (res == 0)
+    printf(<span style="color: red;">"The number is Even"</span>);
+<span style="color: red;">else</span>
+    printf(<span style="color: red;">"The number is Odd"</span>);
+    </pre>
+</body>
+</html>

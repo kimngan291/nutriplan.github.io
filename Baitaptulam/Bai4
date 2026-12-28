@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Using marquee tag</title>
+</head>
+<body style="font-family: 'Times New Roman', serif;">
+    <marquee direction="left" scrollamount="4" style="color: red;">
+        Using the HTML element to insert a scrolling area of text
+    </marquee>
+</body>
+</html>

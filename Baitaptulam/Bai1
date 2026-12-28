@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>HTML Character Entities</title>
+</head>
+<body>
+    <h2>HTML Character Entities</h2>
+    <p>Quick Reference of Character Codes for HTML Special Characters</p>
+    <p>
+        & is &amp;<br>
+        < is &lt;<br>
+        > is &gt;<br>
+        " is &quot;<br>
+        ' is &apos;
+    </p>
+</body>
+</html>
